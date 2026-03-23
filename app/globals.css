@@ -1,26 +1,30 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-header: #112438;
+  --bg-body: #1e3a58;
+  --bg-card: #162e48;
+  --bg-footer: #112438;
+  --accent: #00C8FF;
+  --accent-dark: #0080AA;
+  --text-secondary: #7aaac8;
+  --text-muted: #3a6080;
+  --border: rgba(0,200,255,0.15);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+html { direction: rtl; }
+body { background-color: #1e3f60; color: white; font-family: 'Rubik', sans-serif; direction: rtl; }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+@keyframes scan { from{top:0%} to{top:100%} }
+@keyframes pulse-glow { 0%,100%{box-shadow:0 0 10px rgba(0,200,255,0.3)} 50%{box-shadow:0 0 25px rgba(0,200,255,0.7)} }
+@keyframes fade-up { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+@keyframes live-pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.animate-fade-up { animation: fade-up 0.6s ease forwards; }
+.animate-glow { animation: pulse-glow 2s ease-in-out infinite; }
+.animate-live { animation: live-pulse 1.5s ease-in-out infinite; }
+
+.grid-bg {
+  background-image: linear-gradient(rgba(0,200,255,0.05) 1px,transparent 1px), linear-gradient(90deg,rgba(0,200,255,0.05) 1px,transparent 1px);
+  background-size: 28px 28px;
 }

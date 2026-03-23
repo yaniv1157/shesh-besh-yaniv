@@ -1,0 +1,460 @@
+/* ===== Page wrapper ===== */
+.page {
+  min-height: 100vh;
+  padding: 48px 24px 80px;
+  direction: rtl;
+  font-family: "Rubik", sans-serif;
+}
+
+.inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ===== Header ===== */
+.header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.title {
+  font-size: 40px;
+  font-weight: 900;
+  color: white;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  color: #7aaac8;
+  font-size: 15px;
+}
+
+/* ===== Step labels ===== */
+.stepLabel {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  text-align: center;
+  transition: color 0.3s;
+}
+
+.stepLabelActive {
+  color: #00c8ff;
+}
+
+.stepLabelInactive {
+  color: #2a4a60;
+}
+
+/* ===== Mode selection ===== */
+.modeSection {
+  margin-bottom: 44px;
+}
+
+.modeGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+/* Generic mode card */
+.modeCard {
+  border-radius: 16px;
+  padding: 28px 24px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Computer card states */
+.modeCardComputer {
+  background: rgba(255, 255, 255, 0.03);
+  border: 2px solid rgba(255, 255, 255, 0.08);
+}
+.modeCardComputerActive {
+  background: linear-gradient(135deg, rgba(0, 128, 170, 0.25), rgba(0, 200, 255, 0.15));
+  border: 2px solid #00c8ff;
+  box-shadow: 0 0 30px rgba(0, 200, 255, 0.15), inset 0 0 20px rgba(0, 200, 255, 0.05);
+}
+
+/* Human card states */
+.modeCardHuman {
+  background: rgba(255, 255, 255, 0.03);
+  border: 2px solid rgba(255, 255, 255, 0.08);
+}
+.modeCardHumanActive {
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.2), rgba(167, 139, 250, 0.08));
+  border: 2px solid #a78bfa;
+  box-shadow: 0 0 30px rgba(167, 139, 250, 0.15), inset 0 0 20px rgba(167, 139, 250, 0.05);
+}
+
+/* Video card states */
+.modeCardVideo {
+  background: rgba(255, 255, 255, 0.03);
+  border: 2px solid rgba(255, 255, 255, 0.08);
+}
+.modeCardVideoActive {
+  background: linear-gradient(135deg, rgba(255, 100, 100, 0.2), rgba(255, 160, 80, 0.1));
+  border: 2px solid #ff9955;
+  box-shadow: 0 0 30px rgba(255, 150, 80, 0.15), inset 0 0 20px rgba(255, 150, 80, 0.05);
+}
+
+/* Mode icon container */
+.modeIcon {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  transition: all 0.2s;
+}
+.modeIconDefault {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.modeIconComputer {
+  background: linear-gradient(135deg, #0080aa, #00c8ff);
+  border: 1px solid transparent;
+  box-shadow: 0 4px 20px rgba(0, 200, 255, 0.4);
+}
+.modeIconHuman {
+  background: linear-gradient(135deg, #7c3aed, #a78bfa);
+  border: 1px solid transparent;
+  box-shadow: 0 4px 20px rgba(167, 139, 250, 0.4);
+}
+.modeIconVideo {
+  background: linear-gradient(135deg, #cc4400, #ff9955);
+  border: 1px solid transparent;
+  box-shadow: 0 4px 20px rgba(255, 150, 80, 0.4);
+}
+
+.modeCardTitle {
+  font-size: 19px;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.modeCardDesc {
+  font-size: 13px;
+  color: #4a6a80;
+}
+.modeCardDescActive {
+  color: #7aaac8;
+}
+
+/* Checkmark badge */
+.checkBadge {
+  margin-right: auto;
+  margin-left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 900;
+}
+.checkBadgeComputer {
+  background: #00c8ff;
+  color: #000;
+}
+.checkBadgeHuman {
+  background: #a78bfa;
+  color: #000;
+}
+.checkBadgeVideo {
+  background: #ff9955;
+  color: #000;
+}
+
+/* ===== Invite panel (video mode) ===== */
+.invitePanel {
+  margin-top: 20px;
+  background: rgba(255, 150, 80, 0.06);
+  border: 1px solid rgba(255, 150, 80, 0.25);
+  border-radius: 14px;
+  padding: 18px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inviteTitle {
+  font-size: 13px;
+  color: #ffcc99;
+  font-weight: 700;
+}
+
+.inviteUrl {
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 12px;
+  color: #aaccdd;
+  font-family: monospace;
+  direction: ltr;
+  word-break: break-all;
+}
+
+.inviteActions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.copyBtn {
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: "Rubik", sans-serif;
+  transition: all 0.2s;
+}
+.copyBtnDefault {
+  background: rgba(255, 150, 80, 0.15);
+  border: 1px solid rgba(255, 150, 80, 0.4);
+  color: #ff9955;
+}
+.copyBtnCopied {
+  background: rgba(0, 200, 100, 0.2);
+  border: 1px solid #00cc66;
+  color: #00dd77;
+}
+
+.roomCode {
+  font-size: 12px;
+  color: #556677;
+}
+
+.roomCodeValue {
+  color: #ffaa66;
+}
+
+.inviteNote {
+  font-size: 11px;
+  color: #667788;
+}
+
+/* ===== Wins section ===== */
+.winsSection {
+  margin-bottom: 56px;
+}
+
+.winsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.winsCard {
+  position: relative;
+  border-radius: 18px;
+  padding: 32px 20px 28px;
+  transition: all 0.2s;
+  text-align: center;
+  overflow: hidden;
+}
+.winsCard:hover {
+  transform: translateY(-4px) scale(1.03);
+}
+.winsCardEnabled {
+  background: linear-gradient(145deg, rgba(20, 50, 80, 0.9), rgba(10, 30, 55, 0.95));
+  border: 1.5px solid rgba(0, 200, 255, 0.2);
+  cursor: pointer;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  opacity: 1;
+}
+.winsCardDisabled {
+  background: rgba(10, 20, 35, 0.6);
+  border: 1.5px solid rgba(255, 255, 255, 0.04);
+  cursor: default;
+  opacity: 0.35;
+}
+
+.winsGlowLine {
+  position: absolute;
+  top: 0;
+  left: 20%;
+  right: 20%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 200, 255, 0.4), transparent);
+}
+
+.winsBadge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  font-size: 10px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+.winsBadge_cyan {
+  color: #00c8ff;
+  background: rgba(0, 200, 255, 0.094);
+  border: 1px solid rgba(0, 200, 255, 0.333);
+}
+
+.winsBadge_purple {
+  color: #a78bfa;
+  background: rgba(167, 139, 250, 0.094);
+  border: 1px solid rgba(167, 139, 250, 0.333);
+}
+
+.winsIcon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.winsNumber {
+  font-size: 64px;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 12px;
+}
+.winsNumberEnabled {
+  color: white;
+  text-shadow: 0 0 40px rgba(0, 200, 255, 0.3);
+}
+.winsNumberDisabled {
+  color: #3a5a70;
+}
+
+.winsLabel {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.winsLabelEnabled {
+  color: #e0f0ff;
+}
+.winsLabelDisabled {
+  color: #3a5a70;
+}
+
+.winsDesc {
+  font-size: 12px;
+}
+.winsDescEnabled {
+  color: #7aaac8;
+}
+.winsDescDisabled {
+  color: #2a4a60;
+}
+
+.winsCta {
+  margin-top: 18px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.winsCtaDefault {
+  color: #00c8ff;
+}
+.winsCtaVideo {
+  color: #ff9955;
+}
+
+/* ===== Active games ===== */
+.activeSection {
+  /* intentionally no extra styles — layout done with flex */
+}
+
+.activeSectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.activeDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00ff88;
+  box-shadow: 0 0 8px #00ff88;
+  flex-shrink: 0;
+}
+
+.activeSectionTitle {
+  font-size: 18px;
+  font-weight: 800;
+  color: white;
+}
+
+.activeList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.activeGameRow {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.activeGamePlayers {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.activePlayerName {
+  font-weight: 700;
+  color: white;
+}
+
+.activeVs {
+  color: #00c8ff;
+  font-weight: 900;
+  font-size: 12px;
+}
+
+.activeGameMeta {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.activeScore {
+  color: #00c8ff;
+  font-weight: 800;
+  font-size: 17px;
+}
+
+.activeMode {
+  color: #3a6080;
+  font-size: 11px;
+}
+
+.watchBtn {
+  background: rgba(0, 200, 255, 0.08);
+  border: 1px solid rgba(0, 200, 255, 0.2);
+  color: #00c8ff;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: "Rubik", sans-serif;
+}
+
+/* Shake is handled via the Web Animations API in page.tsx to avoid
+   lint false-positives on @keyframes transform usage. */

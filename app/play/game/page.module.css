@@ -1,0 +1,85 @@
+.pageWrapper {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #b07040 0%, #7a4820 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px 16px;
+  overflow-x: auto;
+  font-family: "Rubik", sans-serif;
+}
+
+/* Match winner screen */
+.matchOver {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #b07040 0%, #7a4820 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  font-family: "Rubik", sans-serif;
+  color: #fff8e8;
+  text-align: center;
+}
+
+.matchOverTitle {
+  font-size: 48px;
+  font-weight: 900;
+  color: #ffd700;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+}
+
+.matchOverScore {
+  font-size: 22px;
+  color: #f5ede0;
+}
+
+.matchOverButtons {
+  display: flex;
+  gap: 16px;
+}
+
+.btnNewTournament {
+  padding: 14px 40px;
+  background: linear-gradient(135deg, #8b6020, #c89040);
+  border: 2px solid #ffd700;
+  border-radius: 12px;
+  color: #fff8e8;
+  font-size: 18px;
+  font-weight: 800;
+  cursor: pointer;
+  font-family: "Rubik", sans-serif;
+}
+
+.btnExit {
+  padding: 14px 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  color: #fff8e8;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: "Rubik", sans-serif;
+}
+
+/* Board wrapper — relative so video bubbles can float over it */
+.boardWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* Suspense loading fallback */
+.suspenseFallback {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #b07040 0%, #7a4820 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c8905a;
+  font-size: 20px;
+  font-family: "Rubik", sans-serif;
+}
